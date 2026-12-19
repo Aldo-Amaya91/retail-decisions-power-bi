@@ -1,10 +1,10 @@
-# Retail Sales Dashboard — Power BI
+# From Sales Data to Store Decisions — Power BI
 
 **A six-page Power BI report that shows a store which best sellers to reorder, which slow sellers to stop buying and which customers to focus on.**
 
 The data covers 11,340 orders placed between April 2023 and April 2025 for 50 products in 12 categories, bought by 1,000 customers across 50 U.S. states, plus the current stock of every product. The four CSV files are cleaned in Power Query, modeled as a star schema and analyzed with DAX.
 
-[Report (PDF)](docs/sales_dashboard.pdf) · [Power BI file (.pbix)](sales_dashboard.pbix) · [Data](data/)
+[Report (PDF)](docs/retail_decisions.pdf) · [Power BI file (.pbix)](retail_decisions.pbix) · [Data](data/)
 
 ![Landing page](images/01_landing_page.png)
 
@@ -84,8 +84,8 @@ The data ends on April 12, 2025, so the trends show full months only (May 2023 t
 
 | Path | Contents |
 |---|---|
-| `sales_dashboard.pbix` | Power BI report, with the data included |
-| `docs/sales_dashboard.pdf` | PDF export of the six report pages |
+| `retail_decisions.pbix` | Power BI report, with the data included |
+| `docs/retail_decisions.pdf` | PDF export of the six report pages |
 | `data/` | The four source CSV files |
 | `images/` | Page screenshots, data model and drill-through demo used in this README |
 
@@ -95,7 +95,7 @@ The data ends on April 12, 2025, so the trends show full months only (May 2023 t
 
 ## How to open
 
-1. Install [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop) (free) and open `sales_dashboard.pbix`.
+1. Install [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop) (free) and open `retail_decisions.pbix`.
 2. In Power BI Desktop, use Ctrl + click on the navigation buttons. In the Power BI service, a normal click works.
 3. The *Sales by State* map is a Shape map, a preview feature. To enable it, go to File > Options and settings > Options > Preview features. The map is also visible in the PDF.
 4. To refresh the data, point the four queries to the files in `data/`: Home > Transform data > Data source settings > Change Source.
